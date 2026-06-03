@@ -19,4 +19,4 @@ I specialize in engineering production-grade, asynchronous backend systems and d
 > Designed and deployed a high-performance churn prediction system utilizing **XGBoost**. Integrated **MLflow** for robust hyperparameter tracking and automated model versioning, wrapping the final model in an asynchronous FastAPI microservice for seamless production deployment.
 
 ---
-📫 **Let's connect:** https://www.linkedin.com/in/parth-keskar-278106321/
+📬 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/parth-keskar-278106321/)
